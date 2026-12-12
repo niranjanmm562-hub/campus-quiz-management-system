@@ -1,0 +1,10 @@
+{
+  "name": "campus-quiz-management-system",
+  "version": "1.0.0",
+  "description": "College Quiz Management System with Student, Faculty, and Principal portals",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
