@@ -67,23 +67,6 @@ export async function renderAuthView(container, onAuthenticated) {
                 <button type="submit" class="btn btn-primary btn-block" id="login-submit">Sign In to Portal</button>
               </form>
 
-              <div class="demo-box">
-                <div class="demo-box-title">One-Click Demo Sign In (Password: Password@123)</div>
-                <div class="demo-grid">
-                  <button type="button" class="demo-btn" data-email="aarav.sharma@college.edu">
-                    <strong>Student</strong>
-                    <span>Aarav (CSE)</span>
-                  </button>
-                  <button type="button" class="demo-btn" data-email="meera.iyer@college.edu">
-                    <strong>Faculty</strong>
-                    <span>Dr. Meera</span>
-                  </button>
-                  <button type="button" class="demo-btn" data-email="principal@college.edu">
-                    <strong>Principal</strong>
-                    <span>Dr. Kulkarni</span>
-                  </button>
-                </div>
-              </div>
             ` : `
               <h2 style="font-size:1.35rem;margin-bottom:4px;">Create College Account</h2>
               <p class="muted small" style="margin-bottom:16px;">Students get instant access; Faculty accounts require Principal approval.</p>
